@@ -10,4 +10,11 @@ npm run dev
 
 ## Vercel
 
-Sovellus on `site/`-kansiossa. Juuren `vercel.json` asettaa Root Directoryksi `site`. Jos dashboardissa on Root Directory tyhjä tai väärä, aseta se Project Settings → Build and Deployment → Root Directory → `site` ja tee uusi deploy.
+Sovellus on kansiossa `site`. Kun luot projektin:
+
+1. Importoi GitHub-repo `Handleri655/koneurakointiisomottonen`
+2. Aseta **Root Directory** arvoon `site` (Edit / Override, ei repon juuri)
+3. Framework: Next.js (automaattinen)
+4. Deploy
+
+Jos Root Directory jää tyhjäksi, Vercel antaa 404.

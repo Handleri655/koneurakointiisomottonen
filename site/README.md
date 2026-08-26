@@ -14,7 +14,7 @@ Avaa [http://localhost:3000](http://localhost:3000).
 
 ## Julkaisu
 
-Sivusto on Next.js-sovellus kansiossa `site`. Helpoin julkaisu on [Vercel](https://vercel.com): juuren `vercel.json` osoittaa tuohon kansioon. Jos deploy silti 404, aseta Project Settings → Root Directory → `site` ja redeploy. Liitä oma domain `koneurakointiisomottonen.com` DNS-asetuksista.
+Sivusto on Next.js-sovellus kansiossa `site`. Vercelissä aseta **Root Directory** arvoon `site` projektia luodessa. Liitä oma domain `koneurakointiisomottonen.com` DNS-asetuksista.
 
 ## Yhteydenottolomake
 
